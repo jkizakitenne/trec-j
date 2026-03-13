@@ -2,6 +2,7 @@
 
 うつ病患者の治療経過を可視化・分析するための臨床意思決定支援ダッシュボードです。
 
+**App**: [trec-j.vercel.app](https://trec-j.vercel.app/)
 **Deploy**: [vercel.com/yas-2317s-projects/trec-j](https://vercel.com/yas-2317s-projects/trec-j)
 **Repository**: [github.com/jkizakitenne/trec-j](https://github.com/jkizakitenne/trec-j)
 
