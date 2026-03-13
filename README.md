@@ -2,6 +2,9 @@
 
 うつ病患者の治療経過を可視化・分析するための臨床意思決定支援ダッシュボードです。
 
+**Deploy**: [vercel.com/yas-2317s-projects/trec-j](https://vercel.com/yas-2317s-projects/trec-j)
+**Repository**: [github.com/jkizakitenne/trec-j](https://github.com/jkizakitenne/trec-j)
+
 ## 概要
 
 患者の評価スコア推移・治療エピソード比較・予後予測をワンページで確認できます。
@@ -41,6 +44,10 @@ npm run dev
 ```
 
 ブラウザで [http://localhost:3000](http://localhost:3000) を開いてください。
+
+## デプロイ
+
+`main` ブランチへ push すると Vercel が自動でデプロイします。
 
 ## 注意事項
 
